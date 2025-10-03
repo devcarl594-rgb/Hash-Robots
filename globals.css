@@ -1,0 +1,13 @@
+@import "tailwindcss";
+
+#robot-container {
+    @apply flex flex-wrap;
+}
+
+#robot-container > a {
+    @apply hover:opacity-8 duration-300;
+}
+
+#robot-container > img {
+    @apply cursor-pointer;
+}

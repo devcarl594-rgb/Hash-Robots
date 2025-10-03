@@ -1,0 +1,39 @@
+{
+  "name": "robots",
+  "version": "1.0.0",
+  "description": "Fetching some robots to display using VanillaJS and TailwindCSS",
+  "main": "script.js",
+  "scripts": {
+    "serve": "live-server --watch=index.html --port=3000",
+    "dev": "tailwindcss -i ./globals.css -o ./dist/globals.css --watch",
+    "start": "npm-run-all --parallel dev serve"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/devcarl594-rgb/Hash-Robots.git"
+  },
+  "keywords": [
+    "Robots",
+    "GIT",
+    "TailwindCSS",
+    "VanillaJS",
+    "JavaScript",
+    "HTML",
+    "CSS",
+    "Hash"
+  ],
+  "author": "DevCarl",
+  "license": "MIT",
+  "bugs": {
+    "url": "https://github.com/devcarl594-rgb/Hash-Robots/issues"
+  },
+  "homepage": "https://github.com/devcarl594-rgb/Hash-Robots#readme",
+  "dependencies": {
+    "@tailwindcss/cli": "^4.1.14",
+    "live-server": "^1.2.2",
+    "tailwindcss": "^4.1.14"
+  },
+  "devDependencies": {
+    "npm-run-all": "^4.1.5"
+  }
+}
